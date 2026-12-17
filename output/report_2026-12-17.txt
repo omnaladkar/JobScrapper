@@ -1,0 +1,62 @@
+# Daily Job Report - 2026-12-17
+
+Looking back 3 days (score >= 30)
+
+Total new jobs found: 11
+
+1. MongoDB - Application engineer
+   Location: Bengaluru
+   Score: 90/100
+   Apply: https://www.mongodb.com/careers/job/?gh_jid=8333589
+
+2. Bolna - Product Engineer, Voice AI
+   Location: Bengaluru
+   Score: 80/100
+   Apply: https://jobs.ashbyhq.com/bolna/dae9d4f0-fcef-478d-a774-86e80eb437ac/application
+
+3. Okta - Demo Engineering Developer
+   Location: Bengaluru, India
+   Score: 70/100
+   Apply: https://www.okta.com/company/careers/job-listing/?gh_jid=8377182
+
+4. Rubrik - Software Engineer - Enterprise Apps
+   Location: Bangalore 
+   Score: 65/100
+   Apply: https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589
+
+5. SigNoz - Growth Engineer, Open Source
+   Location: India
+   Score: 60/100
+   Apply: https://jobs.ashbyhq.com/SigNoz/19c0a105-ac7d-445c-bc31-0af3294c694d/application
+
+6. Bolna - Product Engineer, Backend
+   Location: Bengaluru
+   Score: 60/100
+   Apply: https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b/application
+
+7. Saviynt - SOC II Analyst - AWS/Azure Cloud Security
+   Location: Bengaluru, India
+   Score: 40/100
+   Apply: https://jobs.lever.co/saviynt/9092af3c-a41f-499d-abc4-fc752709cec2/apply
+
+8. GitLab - Enterprise Applications Developer, Enterprise AI
+   Location: Bangalore, India
+   Score: 30/100
+   Apply: https://job-boards.greenhouse.io/gitlab/jobs/8940982002
+
+9. Commvault - Gainsight Engineer
+   Location: Bangalore, India; Hyderbad, India
+   Score: 30/100
+   Apply: https://job-boards.greenhouse.io/commvault/jobs/5391562008
+
+10. Databricks - AI Engineer, AI FDE
+   Location: Bengaluru, India
+   Score: 30/100
+   Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002
+
+11. Databricks - Evergreen - AI Engineer, AI FDE
+   Location: Mumbai, India
+   Score: 30/100
+   Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002
+
+Generated at: 2026-12-17T08:45:44.399864
