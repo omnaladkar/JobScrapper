@@ -1,0 +1,17 @@
+# Daily Job Report - 2026-12-19
+
+Looking back 3 days (score >= 30)
+
+Total new jobs found: 2
+
+1. Turing - Forward Deployed Engineer
+   Location: Gurugram, Haryana, India
+   Score: 30/100
+   Apply: https://job-boards.greenhouse.io/turing/jobs/6301629004
+
+2. Turing - Forward Deployed Engineer
+   Location: Mumbai, Maharashtra, India
+   Score: 30/100
+   Apply: https://job-boards.greenhouse.io/turing/jobs/6301666004
+
+Generated at: 2026-12-19T08:20:59.237587
