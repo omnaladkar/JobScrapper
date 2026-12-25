@@ -1,0 +1,12 @@
+# Daily Job Report - 2026-12-25
+
+Looking back 3 days (score >= 30)
+
+Total new jobs found: 1
+
+1. Databricks - Workday Integration Developer
+   Location: Bengaluru, India
+   Score: 40/100
+   Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002
+
+Generated at: 2026-12-25T09:21:54.353559
