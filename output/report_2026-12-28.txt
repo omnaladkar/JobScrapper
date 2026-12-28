@@ -1,0 +1,12 @@
+# Daily Job Report - 2026-12-28
+
+Looking back 3 days (score >= 30)
+
+Total new jobs found: 1
+
+1. Microsoft - Software Engineer II - CoreAI
+   Location: Telangana, Hyderabad + 2 more, India
+   Score: 35/100
+   Apply: https://apply.careers.microsoft.com/careers/job/1970393557041948?keywords=java+spring+boot
+
+Generated at: 2026-12-28T10:09:41.098828
