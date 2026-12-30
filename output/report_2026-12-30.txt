@@ -1,0 +1,12 @@
+# Daily Job Report - 2026-12-30
+
+Looking back 3 days (score >= 30)
+
+Total new jobs found: 1
+
+1. Zscaler - Implementation Engineer, SecOps (Exposure Management)
+   Location: Bangalore, IND
+   Score: 50/100
+   Apply: https://job-boards.greenhouse.io/zscaler/jobs/5321995007
+
+Generated at: 2026-12-30T09:44:55.556228
